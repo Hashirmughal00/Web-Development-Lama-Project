@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* @import '@fontsource-variable/montserrat'; */
+
+@theme {
+    --font-montserrat: "Montserrat", sans-serif;
+}
+
+*{
+    font-family: "Montserrat" , sans-serif;
+    /* font-weight: 100 !important; */
+}
